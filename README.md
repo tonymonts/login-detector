@@ -1,5 +1,3 @@
-
-cat > README.md << 'EOF'
 # Login Detector
 
 A small Python script that reads a Linux SSH log and prints the failed login attempts.
