@@ -1,5 +1,6 @@
-with open("./auth.log") as x:
-    a = ("Invalid user")
-    for users in x:
-        if a in users:
-            print(f"Here are the failed login attempt:{users.strip()}")
+with open ("./auth.log") as  x:
+    y = ("Invalid user")
+    for user in x:
+        if y in user:
+            split = user.split()
+            print(f"here are the users: {split[7]}")
