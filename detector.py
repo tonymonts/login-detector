@@ -3,4 +3,4 @@ with open ("./auth.log") as  x:
     for user in x:
         if y in user:
             split = user.split()
-            print(f"here are the users: {split[7]}")
+            print(f"here are the users: {split[7]} here are the ip: {split[9]} ")
