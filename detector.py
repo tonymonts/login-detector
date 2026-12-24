@@ -1,6 +1,10 @@
-with open ("./auth.log") as  x:
+tally = {}
+
+with open ("sample.log") as x:
     y = ("Invalid user")
     for user in x:
         if y in user:
             split = user.split()
-            print(f"here are the users: {split[7]} here are the ip: {split[9]} ")
+            ip = split[9]
+            tally[ip] = tally.get(ip,0 ) + 1
+print(tally) 
